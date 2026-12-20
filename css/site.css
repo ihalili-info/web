@@ -166,7 +166,6 @@ strong, dt { font-weight: 500; }
 .doc__text { display: grid; gap: var(--space-md); max-width: 68ch; font-size: var(--text-lead); line-height: 1.55; }
 .doc__text ul { display: grid; gap: var(--space-sm); margin: 0; padding-left: 1.2em; }
 .doc__text strong { font-weight: 700; }
-.doc mark { padding: 0 0.25em; background: var(--color-fill-in); color: var(--color-ink); }
 
 @media (max-width: 72rem) {
   .nav__in { gap: var(--space-lg); }
