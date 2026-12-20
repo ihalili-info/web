@@ -1,9 +1,9 @@
-// Contact form. Set data-endpoint on the <form> to the URL that accepts enquiries (POST, form data).
+// Contact form. data-endpoint on the <form> is the URL that accepts enquiries (POST, URL-encoded fields).
 // While it is empty the form validates but tells the visitor plainly that nothing was sent.
 document.querySelectorAll('form[data-endpoint]').forEach((form) => {
   const help = form.querySelector('.help');
   const button = form.querySelector('button[type="submit"]');
-  const fields = [...form.querySelectorAll('input, textarea')];
+  const fields = [...form.querySelectorAll('input[required], textarea[required]')];
   const messages = {
     name: 'Add your name so we know who is writing.',
     email: 'Write your email as name@example.com so we can reply.',
@@ -36,7 +36,7 @@ document.querySelectorAll('form[data-endpoint]').forEach((form) => {
     button.setAttribute('aria-busy', 'true');
     help.textContent = 'Sending…';
     try {
-      const response = await fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) });
+      const response = await fetch(form.dataset.endpoint, { method: 'POST', body: new URLSearchParams(new FormData(form)) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       form.reset();
       help.textContent = 'Your message was received. We will reply by email.';

@@ -150,16 +150,17 @@
             <p>We offer competitive pay and flexible arrangements. Choose “Joining the team” in the form.</p>
           </div>
         </div>
-        <!-- Set data-endpoint to the URL that receives enquiries. Until then the form says plainly that nothing was sent. -->
-        <form class="block" data-endpoint="" novalidate>
-          <div class="cell"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="form-help"></div>
-          <div class="cell"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="form-help"></div>
+        <!-- data-endpoint is the AWS Lambda function in aws/contact, which emails each enquiry to Inforoot. -->
+        <form class="block" data-endpoint="https://37woj3bug3eyxtcssyj3nfgsp40qenoo.lambda-url.eu-north-1.on.aws/" novalidate>
+          <div class="visually-hidden" aria-hidden="true"><label for="fax">Leave this empty</label><input id="fax" name="fax" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="cell"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="form-help"></div>
+          <div class="cell"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required aria-describedby="form-help"></div>
           <div class="cell cell--wide"><label for="topic">What is it about?</label>
             <select id="topic" name="topic">
               <option>Managed IT</option><option>Software</option><option>Telecom</option><option>Hiring</option><option>Joining the team</option><option>Something else</option>
             </select>
           </div>
-          <div class="cell cell--wide"><label for="message">Message</label><textarea id="message" name="message" rows="4" required aria-describedby="form-help"></textarea></div>
+          <div class="cell cell--wide"><label for="message">Message</label><textarea id="message" name="message" rows="4" maxlength="5000" required aria-describedby="form-help"></textarea></div>
           <div class="cell cell--wide cell--send">
             <button class="btn btn--primary" type="submit">Send message</button>
             <p class="help" id="form-help" role="status"></p>
