@@ -4,7 +4,7 @@
   "name": "inforoot",
   "deploy": {
     "install": "true",
-    "build": "rm -rf dist && mkdir dist && cp -r index.html favicon.svg css js images dist/",
+    "build": "rm -rf dist && mkdir dist && cp -r index.html favicon.svg robots.txt sitemap.xml css js images dist/",
     "output_directory": "dist"
   }
 }
