@@ -48,3 +48,13 @@ document.querySelectorAll('form[data-endpoint]').forEach((form) => {
     }
   });
 });
+
+// "Ask about…" links preselect the matching topic before the page jumps to the form.
+document.querySelectorAll('a[data-topic]').forEach((link) => link.addEventListener('click', () => {
+  document.querySelector('#topic').value = link.dataset.topic;
+}));
+
+// Close the phone menu once a link in it is used.
+document.querySelectorAll('.menu a').forEach((link) => link.addEventListener('click', () => {
+  link.closest('details').open = false;
+}));

@@ -6,16 +6,17 @@
   --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(97% 0.012 240); --color-success: oklch(50% 0.12 150);
+  --color-error: oklch(50% 0.19 27); --color-success: oklch(45% 0.11 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(35% 0.105 256); --color-paper-2: oklch(31% 0.10 257); --color-paper-3: oklch(26.5% 0.095 258);
-  --color-ink: oklch(97% 0.012 240); --color-ink-2: oklch(90% 0.025 242); --color-muted: oklch(80% 0.045 244);
-  --color-rule: oklch(93% 0.02 240 / 0.85); --color-rule-2: oklch(93% 0.02 240 / 0.32);
-  --color-grid: oklch(97% 0.01 240 / 0.09); --color-grid-2: oklch(97% 0.01 240 / 0.2);
-  --color-accent: oklch(97% 0.012 240); --color-accent-ink: oklch(33% 0.105 256); --color-focus: oklch(97% 0.012 240);
-  --font-display: "Chakra Petch", ui-sans-serif, sans-serif; --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
-  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
-  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-heavy: 2px; --shadow-card: none;
-  --tracking-display: -0.012em; --display-weight: 600; --sheet-inset: 20px; --tick: 14px;
+  --color-paper: oklch(99.3% 0.003 262); --color-paper-2: oklch(96.4% 0.009 262); --color-paper-3: oklch(92.5% 0.018 262);
+  --color-ink: oklch(24% 0.08 264); --color-ink-2: oklch(39% 0.055 263); --color-muted: oklch(50% 0.04 262);
+  --color-rule: oklch(87% 0.02 262); --color-line: oklch(74% 0.09 262);
+  --color-accent: oklch(50% 0.19 264); --color-accent-2: oklch(44% 0.18 264); --color-accent-ink: oklch(98.5% 0.006 262); --color-focus: oklch(50% 0.19 264);
+  --color-navy: oklch(23% 0.08 264); --color-on-navy: oklch(97.5% 0.008 262); --color-on-navy-2: oklch(86% 0.035 262); --color-navy-rule: oklch(42% 0.08 264);
+  --color-on-accent-2: oklch(94% 0.025 262);
+  --font-display: "Albert Sans", ui-sans-serif, system-ui, sans-serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 6px; --radius-input: 4px; --rule-hair: 1px;
+  --tracking-display: -0.035em; --display-weight: 300;
+  --text-hero: clamp(3rem, 7.4vw, 7.25rem); --text-statement: clamp(1.75rem, 3.4vw, 3.25rem);
 }
