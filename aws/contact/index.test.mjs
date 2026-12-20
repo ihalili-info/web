@@ -1,6 +1,7 @@
 // Run with: node --test aws/contact/index.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createHandler } from './index.mjs';
 
 process.env.ALLOWED_ORIGINS = 'https://inforoot.net,https://www.inforoot.net';
@@ -57,4 +58,12 @@ test('rejects other sites and methods', async () => {
 
 test('reports a failed send', async () => {
   assert.equal((await call({}, { send: async () => { throw new Error('down'); } })).status, 502);
+});
+
+test('accepts every topic offered on the page', async () => {
+  const page = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+  const topics = [...page.matchAll(/<option>([^<]+)<\/option>/g)].map((m) => m[1]);
+  assert.ok(topics.length > 0);
+  for (const topic of topics) assert.equal((await call({ topic })).status, 200, topic);
+  for (const [, linked] of page.matchAll(/data-topic="([^"]+)"/g)) assert.ok(topics.includes(linked), linked);
 });

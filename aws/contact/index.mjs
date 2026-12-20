@@ -2,7 +2,7 @@
 // Runs as an AWS Lambda function behind a function URL. Settings come from environment variables:
 //   MAIL_FROM, MAIL_TO, ALLOWED_ORIGINS (comma separated)
 
-const TOPICS = ['Managed IT', 'Software', 'Telecom', 'Hiring', 'Joining the team', 'Something else'];
+const TOPICS = ['Managed IT', 'SecOps', 'Software', 'Telecom', 'Hiring', 'Joining the team', 'Something else'];
 const LIMITS = { name: 100, email: 200, message: 5000 };
 const MAX_BODY = 20000;
 const EMAIL = /^[^\s@<>(),;:"\\[\]]+@[^\s@<>(),;:"\\[\]]+\.[a-z0-9-]{2,}$/i;
