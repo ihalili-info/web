@@ -14,6 +14,7 @@
   --color-rule: oklch(87% 0.02 262); --color-line: oklch(74% 0.09 262);
   --color-accent: oklch(50% 0.19 264); --color-accent-2: oklch(44% 0.18 264); --color-accent-ink: oklch(98.5% 0.006 262); --color-focus: oklch(50% 0.19 264);
   --color-navy: oklch(23% 0.08 264); --color-on-navy: oklch(97.5% 0.008 262); --color-on-navy-2: oklch(86% 0.035 262); --color-navy-rule: oklch(42% 0.08 264);
+  --color-fill-in: oklch(92% 0.12 95);
   --color-on-accent-2: oklch(94% 0.025 262);
   --font-display: "Albert Sans", ui-sans-serif, system-ui, sans-serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
   --radius-card: 6px; --radius-input: 4px; --rule-hair: 1px;
