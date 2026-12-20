@@ -1,0 +1,10 @@
+{
+  // Plain HTML site: nothing to install or compile.
+  // The build copies only the public files, so nothing else in the repo is published.
+  "name": "inforoot",
+  "deploy": {
+    "install": "true",
+    "build": "rm -rf dist && mkdir dist && cp -r index.html favicon.svg css js images dist/",
+    "output_directory": "dist"
+  }
+}
